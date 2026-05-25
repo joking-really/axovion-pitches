@@ -1,0 +1,9 @@
+# Local files with API keys - do not commit to git
+furniturezone/index.html
+isracosmetics/index.html
+furniturezone/furniturezone-pitch.zip
+isracosmetics/isracosmetics-pitch.zip
+
+# Keep the placeholder versions in git
+!furniturezone/index.html.placeholder
+!isracosmetics/index.html.placeholder
